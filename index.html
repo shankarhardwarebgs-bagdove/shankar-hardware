@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>शंकर हार्डवेयर एल्युमिनियम एण्ड ग्लास हाउस | नव वर्ष धमाका 2027</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans Devanagari & Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons via CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navyDeep: '#07192f',
+                        royalBlue: '#0d3b66',
+                        crimsonDeep: '#7f1d1d',
+                        crimsonRich: '#991b1b',
+                        gold: '#d4af37',
+                        goldLight: '#f6df85',
+                        goldDark: '#a67c00',
+                    },
+                    fontFamily: {
+                        hindi: ['"Noto Sans Devanagari"', '"Poppins"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Noto Sans Devanagari', 'Poppins', sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+            overflow-x: hidden;
+        }
+
+        /* Festive Hero Background: Deep Navy, Royal Blue, Crimson & Gold glow */
+        .hero-festive {
+            background:
+                radial-gradient(circle at 12% 20%, rgba(212, 175, 55, 0.25) 0%, transparent 40%),
+                radial-gradient(circle at 88% 25%, rgba(153, 27, 27, 0.48) 0%, transparent 45%),
+                linear-gradient(135deg, #07192f 0%, #0d3b66 48%, #58111a 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Gold Metallic Text */
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #fef08a 0%, #d4af37 48%, #f5d061 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Gold Button */
+        .btn-gold {
+            background: linear-gradient(135deg, #f6df85 0%, #d4af37 55%, #b38714 100%);
+            color: #07192f;
+            box-shadow: 0 6px 18px rgba(212, 175, 55, 0.35);
+            transition: all 0.3s ease;
+        }
+        .btn-gold:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 24px rgba(212, 175, 55, 0.55);
+        }
+
+        /* Sparkles Animation */
+        .sparkle {
+            position: absolute;
+            border-radius: 50%;
+            background: #f6df85;
+            box-shadow: 0 0 12px 3px rgba(246, 223, 133, 0.75);
+            animation: twinkle 3s infinite ease-in-out;
+            pointer-events: none;
+        }
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.2; transform: scale(0.7); }
+            50% { opacity: 1; transform: scale(1.3); }
+        }
+
+        /* Marquee Ribbon */
+        .marquee-wrapper {
+            overflow: hidden;
+            white-space: nowrap;
+        }
+        .marquee-content {
+            display: inline-block;
+            animation: marquee 28s linear infinite;
+        }
+        .marquee-wrapper:hover .marquee-content {
+            animation-play-state: paused;
+        }
+        @keyframes marquee {
+            0% { transform: translateX(0%); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Service Cards */
+        .service-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .service-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 32px -12px rgba(13, 59, 102, 0.22);
+        }
+
+        /* Active Filter Tab */
+        .filter-tab.active {
+            background: linear-gradient(135deg, #0d3b66 0%, #07192f 100%);
+            color: #f6df85;
+            border-color: #d4af37;
+            box-shadow: 0 4px 12px rgba(7, 25, 47, 0.28);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-navyDeep">
+
+    <!-- 1. Top Contact & Announcement Bar -->
+    <div class="bg-navyDeep text-white/95 text-xs sm:text-sm py-2 px-4 border-b border-gold/40">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+            <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+                <span><i class="fas fa-user-tie text-gold mr-1.5"></i> प्रो० : <strong>राजीव कुमार</strong></span>
+                <span class="hidden sm:inline"><i class="fas fa-map-marker-alt text-gold mr-1.5"></i> बलहपुर पुनर्वास, बेगूसराय, बिहार</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-3">
+                <a href="tel:7549270574" class="hover:text-goldLight font-semibold transition flex items-center gap-1">
+                    <i class="fas fa-phone-alt text-gold"></i> 7549270574
+                </a>
+                <a href="tel:6203309916" class="hover:text-goldLight font-semibold transition flex items-center gap-1">
+                    <i class="fas fa-phone-alt text-gold"></i> 6203309916
+                </a>
+                <a href="https://wa.me/917549270574?text=नमस्ते%20शंकर%20हार्डवेयर,%20मुझे%20जानकारी%20चाहिए।" target="_blank" rel="noopener noreferrer"
+                   class="bg-emerald-600 hover:bg-emerald-500 text-white px-2.5 py-0.5 rounded-full text-xs font-bold flex items-center gap-1 transition">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=61598179624607" target="_blank" rel="noopener noreferrer"
+                   class="bg-[#1877F2] hover:bg-blue-600 text-white w-6 h-6 rounded-full flex items-center justify-center transition" title="Facebook">
+                    <i class="fab fa-facebook-f text-xs"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Sticky Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo: SH शंकर -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-navyDeep via-royalBlue to-crimsonDeep flex flex-col items-center justify-center border-2 border-gold shadow-md group-hover:scale-105 transition leading-none">
+                        <span class="text-goldLight font-extrabold text-sm tracking-tighter">SH</span>
+                        <span class="text-[9px] font-bold text-white">शंकर</span>
+                    </div>
+                    <div class="leading-tight">
+                        <div class="font-extrabold text-navyDeep text-base sm:text-lg tracking-tight">शंकर हार्डवेयर</div>
+                        <div class="text-[11px] sm:text-xs font-semibold text-crimsonRich">एल्युमिनियम एण्ड ग्लास हाउस</div>
+                    </div>
+                </a>
+
+                <!-- Desktop Links -->
+                <nav class="hidden md:flex items-center gap-7 text-sm font-bold text-slate-700">
+                    <a href="#home" class="hover:text-royalBlue transition">Home</a>
+                    <a href="#services" class="hover:text-royalBlue transition">Services</a>
+                    <a href="#offers" class="hover:text-royalBlue transition">Offers</a>
+                    <a href="#follow-us" class="hover:text-royalBlue transition">Follow Us</a>
+                    <a href="#contact" class="hover:text-royalBlue transition">Contact</a>
+                </nav>
+
+                <!-- Action Buttons & Mobile Menu -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <a href="https://wa.me/917549270574?text=नमस्ते%20शंकर%20हार्डवेयर,%20मुझे%20नव%20वर्ष%20धमाका%202027%20के%20ऑफर्स%20के%20बारे%20में%20जानकारी%20चाहिए।"
+                       target="_blank" rel="noopener noreferrer"
+                       class="hidden sm:inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold px-4 py-2.5 rounded-xl shadow transition">
+                        <i class="fab fa-whatsapp text-lg"></i> WhatsApp करें
+                    </a>
+                    <a href="tel:7549270574" class="inline-flex items-center gap-2 btn-gold text-xs sm:text-sm font-extrabold px-3.5 sm:px-4 py-2.5 rounded-xl">
+                        <i class="fas fa-phone-alt"></i> <span class="hidden sm:inline">कॉल करें</span>
+                    </a>
+                    <button id="mobileMenuBtn" class="md:hidden p-2.5 rounded-xl text-navyDeep hover:bg-slate-100" aria-label="Toggle Menu">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-slate-100 shadow-lg">
+            <div class="px-4 py-3 space-y-1.5 text-sm font-bold text-slate-700">
+                <a href="#home" class="block py-2.5 px-3 rounded-xl hover:bg-royalBlue/5 hover:text-royalBlue">Home (होम)</a>
+                <a href="#services" class="block py-2.5 px-3 rounded-xl hover:bg-royalBlue/5 hover:text-royalBlue">Services (सेवाएं)</a>
+                <a href="#offers" class="block py-2.5 px-3 rounded-xl hover:bg-royalBlue/5 hover:text-royalBlue">Offers (ऑफर्स)</a>
+                <a href="#follow-us" class="block py-2.5 px-3 rounded-xl hover:bg-royalBlue/5 hover:text-royalBlue">Follow Us (Facebook)</a>
+                <a href="#contact" class="block py-2.5 px-3 rounded-xl hover:bg-royalBlue/5 hover:text-royalBlue">Contact (संपर्क)</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. Festive Hero Section: नव वर्ष धमाका 2027 -->
+    <section id="home" class="hero-festive text-white py-14 sm:py-20 lg:py-24 px-4">
+        <div class="sparkle w-2 h-2 top-10 left-[10%]" style="animation-delay: 0s;"></div>
+        <div class="sparkle w-3 h-3 top-24 left-[28%]" style="animation-delay: 0.8s;"></div>
+        <div class="sparkle w-2.5 h-2.5 top-16 right-[16%]" style="animation-delay: 1.4s;"></div>
+        <div class="sparkle w-2 h-2 bottom-20 right-[12%]" style="animation-delay: 0.4s;"></div>
+        <div class="sparkle w-2.5 h-2.5 bottom-12 left-[18%]" style="animation-delay: 1.9s;"></div>
+
+        <div class="max-w-7xl mx-auto relative z-10 grid lg:grid-cols-12 gap-10 items-center">
+            <!-- Left Content -->
+            <div class="lg:col-span-7 text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 bg-crimsonRich/95 border border-gold text-goldLight px-4 py-1.5 rounded-full text-xs sm:text-sm font-extrabold shadow-lg mb-5">
+                    <span>🎉 नव वर्ष धमाका 2027 | NEW YEAR DHAMAKA 2027 🎉</span>
+                </div>
+
+                <h1 class="text-3xl sm:text-5xl lg:text-[52px] font-black leading-tight tracking-tight mb-4">
+                    <span class="text-gold-gradient">शंकर हार्डवेयर</span><br>
+                    <span class="text-white">एल्युमिनियम एण्ड ग्लास हाउस</span>
+                </h1>
+
+                <p class="text-sm sm:text-lg text-goldLight font-semibold mb-4">
+                    एक बार सेवा का मौका अवश्य दें... &nbsp;|&nbsp; <span class="text-white/95">विश्वसनीयता एवं गुणवत्ता का प्रतीक</span>
+                </p>
+
+                <div class="text-sm sm:text-base text-slate-100 max-w-2xl mx-auto lg:mx-0 leading-relaxed mb-8 bg-white/10 backdrop-blur-sm p-4 sm:p-5 rounded-2xl border border-gold/40">
+                    <p class="mb-1.5"><i class="fas fa-gem text-gold mr-2"></i><strong>हमारे यहाँ सभी तरह के ग्लास उचित मूल्य पर उपलब्ध है ।</strong></p>
+                    <p><i class="fas fa-bolt text-gold mr-2"></i><strong>नोट :</strong> हमारे यहाँ हार्डवेयर एवं बिजली वायरिंग से संबंधित सभी सामान मिलता है।</p>
+                </div>
+
+                <!-- Hero CTA Buttons -->
+                <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
+                    <a href="https://wa.me/917549270574?text=नमस्ते%20राजीव%20जी,%20मुझे%20शंकर%20हार्डवेयर%20एल्युमिनियम%20एण्ड%20ग्लास%20हाउस%20के%20नव%20वर्ष%20धमाका%202027%20ऑफर%20की%20जानकारी%20चाहिए।"
+                       target="_blank" rel="noopener noreferrer"
+                       class="bg-emerald-600 hover:bg-emerald-500 text-white px-7 py-3.5 rounded-xl font-extrabold text-base shadow-xl transition flex items-center justify-center gap-2">
+                        <i class="fab fa-whatsapp text-xl"></i> WhatsApp पर पूछताछ करें
+                    </a>
+                    <a href="tel:7549270574"
+                       class="btn-gold px-7 py-3.5 rounded-xl font-extrabold text-base flex items-center justify-center gap-2">
+                        <i class="fas fa-phone-alt"></i> अभी कॉल करें
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Festive Highlights Card -->
+            <div class="lg:col-span-5">
+                <div class="bg-navyDeep/70 backdrop-blur-md border-2 border-gold/70 rounded-3xl p-6 sm:p-8 shadow-2xl relative overflow-hidden">
+                    <div class="text-center mb-5">
+                        <span class="inline-block bg-gradient-to-r from-gold via-goldLight to-gold text-navyDeep font-black text-xs px-4 py-1 rounded-full uppercase tracking-wider mb-2">
+                            New Year Offer 2027
+                        </span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-white">नव वर्ष विशेष सुविधाएं</h2>
+                        <p class="text-goldLight text-xs sm:text-sm mt-1">प्रो० : राजीव कुमार • बलहपुर पुनर्वास, बेगूसराय</p>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-3 text-xs sm:text-sm mb-6">
+                        <div class="bg-royalBlue/50 border border-gold/25 rounded-xl p-3 flex items-center gap-2.5">
+                            <i class="fas fa-door-closed text-gold text-lg"></i>
+                            <span class="font-bold">लेमिनेशन व फाइबर दरवाजा</span>
+                        </div>
+                        <div class="bg-royalBlue/50 border border-gold/25 rounded-xl p-3 flex items-center gap-2.5">
+                            <i class="fas fa-window-maximize text-gold text-lg"></i>
+                            <span class="font-bold">स्लाइडिंग खिड़की</span>
+                        </div>
+                        <div class="bg-royalBlue/50 border border-gold/25 rounded-xl p-3 flex items-center gap-2.5">
+                            <i class="fas fa-bars-staggered text-gold text-lg"></i>
+                            <span class="font-bold">स्टील रेलिंग / सिढ़ी</span>
+                        </div>
+                        <div class="bg-royalBlue/50 border border-gold/25 rounded-xl p-3 flex items-center gap-2.5">
+                            <i class="fas fa-plug-circle-bolt text-gold text-lg"></i>
+                            <span class="font-bold">हार्डवेयर व वायरिंग</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-crimsonDeep/85 rounded-2xl p-4 border border-gold/50 text-center">
+                        <div class="text-xs text-goldLight font-semibold mb-1">सीधे संपर्क करें (Call / WhatsApp)</div>
+                        <div class="flex flex-wrap justify-center gap-x-4 gap-y-1 text-lg sm:text-xl font-black text-white">
+                            <a href="tel:7549270574" class="hover:text-goldLight transition"><i class="fas fa-phone-volume text-gold mr-1"></i>7549270574</a>
+                            <a href="tel:6203309916" class="hover:text-goldLight transition"><i class="fas fa-phone-volume text-gold mr-1"></i>6203309916</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Moving Ribbon Line -->
+    <div class="bg-gradient-to-r from-goldDark via-gold to-goldDark text-navyDeep py-3 font-extrabold text-sm sm:text-base shadow-inner border-y border-goldLight/60">
+        <div class="marquee-wrapper">
+            <div class="marquee-content">
+                <span class="mx-6">🎉 नव वर्ष धमाका 2027</span> •
+                <span class="mx-6">हमारे यहाँ सभी तरह के ग्लास उचित मूल्य पर उपलब्ध है ।</span> •
+                <span class="mx-6">🔌 हार्डवेयर एवं बिजली वायरिंग से संबंधित सभी सामान मिलता है</span> •
+                <span class="mx-6">📞 संपर्क करें: 7549270574, 6203309916</span> •
+                <span class="mx-6">🎉 नव वर्ष धमाका 2027</span> •
+                <span class="mx-6">हमारे यहाँ सभी तरह के ग्लास उचित मूल्य पर उपलब्ध है ।</span> •
+                <span class="mx-6">🔌 हार्डवेयर एवं बिजली वायरिंग से संबंधित सभी सामान मिलता है</span> •
+                <span class="mx-6">📞 संपर्क करें: 7549270574, 6203309916</span> •
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. Services Section with Interactive Category Filter Tabs -->
+    <section id="services" class="py-16 sm:py-20 px-4 max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-10">
+            <span class="inline-block bg-crimsonRich/10 text-crimsonRich font-extrabold text-xs sm:text-sm px-4 py-1.5 rounded-full mb-3">
+                हमारे यहाँ की उपलब्ध सेवाएँ
+            </span>
+            <h2 class="text-2xl sm:text-4xl font-black text-navyDeep mb-3">
+                हमारे प्रमुख <span class="text-royalBlue">उत्पाद व सेवाएं</span>
+            </h2>
+            <p class="text-slate-600 text-sm sm:text-base">
+                किसी भी आइटम के रेट या डिज़ाइन के बारे में जानने के लिए <strong>"रेट पूछें"</strong> या <strong>"सैंपल कैटलॉग देखें"</strong> बटन दबाएं।
+            </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="flex flex-wrap justify-center gap-2.5 sm:gap-3 mb-10">
+            <button class="filter-tab active px-5 py-2.5 rounded-xl border border-slate-300 bg-white font-bold text-sm transition" data-filter="all">
+                सभी (All)
+            </button>
+            <button class="filter-tab px-5 py-2.5 rounded-xl border border-slate-300 bg-white text-slate-700 font-bold text-sm hover:border-royalBlue transition" data-filter="doors">
+                दरवाजे
+            </button>
+            <button class="filter-tab px-5 py-2.5 rounded-xl border border-slate-300 bg-white text-slate-700 font-bold text-sm hover:border-royalBlue transition" data-filter="window-railing">
+                खिड़की व रेलिंग
+            </button>
+            <button class="filter-tab px-5 py-2.5 rounded-xl border border-slate-300 bg-white text-slate-700 font-bold text-sm hover:border-royalBlue transition" data-filter="glass-hardware">
+                ग्लास व हार्डवेयर
+            </button>
+        </div>
+
+        <!-- Services Grid (All 8 Services) -->
+        <div id="servicesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Rendered by JavaScript -->
+        </div>
+    </section>
+
+    <!-- 5. Promotional Advertisement Banner Highlights -->
+    <section id="offers" class="py-16 bg-navyDeep text-white px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-goldLight font-bold text-xs sm:text-sm uppercase tracking-wider">विज्ञापन हाईलाइट्स (Special Offers)</span>
+                <h2 class="text-2xl sm:text-4xl font-black mt-1">नव वर्ष धमाका <span class="text-gold-gradient">2027 ऑफर्स</span></h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Offer Card 1 -->
+                <div class="bg-gradient-to-br from-crimsonDeep to-navyDeep border-2 border-gold/50 rounded-3xl p-7 shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-gold/20 border border-gold text-goldLight flex items-center justify-center text-2xl mb-5">
+                            <i class="fas fa-gift"></i>
+                        </div>
+                        <span class="inline-block bg-gold text-navyDeep text-xs font-black px-3 py-1 rounded-full mb-3">नव वर्ष धमाका 2027</span>
+                        <h3 class="text-xl font-extrabold text-white mb-2">विशेष त्यौहार छूट व पक्का काम</h3>
+                        <p class="text-slate-200 text-sm leading-relaxed mb-6">लेमिनेशन, फाइबर, एल्युमिनियम दरवाजा और स्लाइडिंग खिड़की की बुकिंग पर उचित रेट और भरोसेमंद फिटिंग।</p>
+                    </div>
+                    <a href="https://wa.me/917549270574?text=नमस्ते,%20मुझे%20नव%20वर्ष%20धमाका%202027%20ऑफर%20की%20जानकारी%20चाहिए।" target="_blank" rel="noopener noreferrer"
+                       class="btn-gold text-center py-2.5 px-4 rounded-xl font-extrabold text-sm">
+                        <i class="fab fa-whatsapp mr-1"></i> ऑफर पूछें
+                    </a>
+                </div>
+
+                <!-- Offer Card 2 -->
+                <div class="bg-gradient-to-br from-royalBlue to-navyDeep border-2 border-gold/50 rounded-3xl p-7 shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-gold/20 border border-gold text-goldLight flex items-center justify-center text-2xl mb-5">
+                            <i class="fas fa-layer-group"></i>
+                        </div>
+                        <span class="inline-block bg-sky-400 text-navyDeep text-xs font-black px-3 py-1 rounded-full mb-3">ग्लास उपलब्धता</span>
+                        <h3 class="text-xl font-extrabold text-white mb-2">सभी तरह के ग्लास उचित मूल्य पर</h3>
+                        <p class="text-slate-200 text-sm leading-relaxed mb-6">हमारे यहाँ सभी तरह के ग्लास उचित मूल्य पर उपलब्ध है — खिड़की, दरवाजा, पार्टीशन और डिजाइनर ग्लास।</p>
+                    </div>
+                    <a href="https://wa.me/917549270574?text=नमस्ते,%20मुझे%20ग्लास%20के%20रेट%20जानने%20हैं।" target="_blank" rel="noopener noreferrer"
+                       class="btn-gold text-center py-2.5 px-4 rounded-xl font-extrabold text-sm">
+                        <i class="fab fa-whatsapp mr-1"></i> ग्लास रेट पूछें
+                    </a>
+                </div>
+
+                <!-- Offer Card 3 -->
+                <div class="bg-gradient-to-br from-emerald-900 to-navyDeep border-2 border-gold/50 rounded-3xl p-7 shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-gold/20 border border-gold text-goldLight flex items-center justify-center text-2xl mb-5">
+                            <i class="fas fa-plug-circle-bolt"></i>
+                        </div>
+                        <span class="inline-block bg-emerald-400 text-navyDeep text-xs font-black px-3 py-1 rounded-full mb-3">हार्डवेयर व बिजली</span>
+                        <h3 class="text-xl font-extrabold text-white mb-2">हार्डवेयर एवं बिजली वायरिंग सामान</h3>
+                        <p class="text-slate-200 text-sm leading-relaxed mb-6">नोट: हमारे यहाँ हार्डवेयर एवं बिजली वायरिंग से संबंधित सभी सामान एक ही दुकान पर उपलब्ध है।</p>
+                    </div>
+                    <a href="https://wa.me/917549270574?text=नमस्ते,%20मुझे%20हार्डवेयर%20और%20बिजली%20वायरिंग%20का%20सामान%20चाहिए।" target="_blank" rel="noopener noreferrer"
+                       class="btn-gold text-center py-2.5 px-4 rounded-xl font-extrabold text-sm">
+                        <i class="fab fa-whatsapp mr-1"></i> सामान की लिस्ट भेजें
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Dedicated Follow Us on Facebook Section -->
+    <section id="follow-us" class="py-16 px-4 bg-white border-b border-slate-200">
+        <div class="max-w-4xl mx-auto">
+            <div class="bg-gradient-to-br from-blue-50 via-white to-slate-50 border-2 border-[#1877F2]/30 rounded-3xl p-8 sm:p-10 shadow-lg flex flex-col md:flex-row items-center gap-8">
+                <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-3xl bg-[#1877F2] text-white flex items-center justify-center text-4xl sm:text-5xl shadow-xl flex-shrink-0">
+                    <i class="fab fa-facebook-f"></i>
+                </div>
+                <div class="text-center md:text-left flex-1">
+                    <span class="inline-block bg-[#1877F2]/10 text-[#1877F2] font-extrabold text-xs px-3 py-1 rounded-full mb-2">
+                        हमसे जुड़ें (Follow Us on Facebook)
+                    </span>
+                    <h2 class="text-2xl sm:text-3xl font-black text-navyDeep mb-2">
+                        हमारे Facebook पेज से जुड़ें
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base mb-5">
+                        नए दरवाजे, स्लाइडिंग खिड़की, स्टील रेलिंग के ताज़ा डिज़ाइन और <strong>नव वर्ष धमाका 2027</strong> के ऑफर्स देखने के लिए हमें Facebook पर फॉलो करें।
+                    </p>
+                    <a href="https://www.facebook.com/profile.php?id=61598179624607" target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center gap-2.5 bg-[#1877F2] hover:bg-blue-700 text-white font-extrabold text-base px-7 py-3.5 rounded-xl shadow-lg transition">
+                        <i class="fab fa-facebook text-xl"></i> Facebook पर फॉलो करें
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Direct WhatsApp Inquiry Form -->
+    <section id="inquiry" class="py-16 px-4 bg-gradient-to-b from-slate-100 to-white">
+        <div class="max-w-4xl mx-auto bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden grid md:grid-cols-5">
+            <!-- Info Panel -->
+            <div class="md:col-span-2 bg-gradient-to-br from-navyDeep to-royalBlue text-white p-8 flex flex-col justify-between">
+                <div>
+                    <h3 class="text-2xl font-black text-gold-gradient mb-3">तुरंत रेट जानें</h3>
+                    <p class="text-slate-200 text-sm leading-relaxed mb-6">
+                        अपना नाम, मोबाइल नंबर और सामान चुनें — बटन दबाते ही सीधे <strong>WhatsApp</strong> पर मैसेज भेजें।
+                    </p>
+                    <div class="space-y-4 text-sm">
+                        <div class="flex items-start gap-3">
+                            <i class="fas fa-user-tie text-gold mt-1"></i>
+                            <div>
+                                <div class="text-white/70 text-xs">प्रोप्राइटर</div>
+                                <div class="font-bold">प्रो० : राजीव कुमार</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i class="fas fa-map-marker-alt text-gold mt-1"></i>
+                            <div>
+                                <div class="text-white/70 text-xs">पता</div>
+                                <div class="font-bold">बलहपुर पुनर्वास, बेगूसराय, बिहार</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i class="fas fa-phone-alt text-gold mt-1"></i>
+                            <div>
+                                <div class="text-white/70 text-xs">मोबाइल / WhatsApp</div>
+                                <a href="tel:7549270574" class="font-bold text-goldLight text-base block">7549270574</a>
+                                <a href="tel:6203309916" class="font-bold text-goldLight text-base block">6203309916</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-8 pt-4 border-t border-white/15 text-xs text-goldLight">
+                    एक बार सेवा का मौका अवश्य दें...
+                </div>
+            </div>
+
+            <!-- Form -->
+            <div class="md:col-span-3 p-8">
+                <form id="whatsappForm" class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-bold text-slate-700 mb-1">आपका नाम (Name) *</label>
+                        <input type="text" id="custName" required placeholder="अपना नाम लिखें"
+                               class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-royalBlue focus:ring-2 focus:ring-royalBlue/20 outline-none text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-slate-700 mb-1">मोबाइल नंबर (Phone) *</label>
+                        <input type="tel" id="custPhone" required placeholder="10 अंकों का मोबाइल नंबर"
+                               class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-royalBlue focus:ring-2 focus:ring-royalBlue/20 outline-none text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-slate-700 mb-1">कौन-सी सेवा / सामान चाहिए? *</label>
+                        <select id="custService" required
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-royalBlue focus:ring-2 focus:ring-royalBlue/20 outline-none text-sm bg-white">
+                            <option value="लेमिनेशन दरवाजा">लेमिनेशन दरवाजा</option>
+                            <option value="फाइबर दरवाजा">फाइबर दरवाजा</option>
+                            <option value="एल्युमिनियम दरवाजा">एल्युमिनियम दरवाजा</option>
+                            <option value="स्लाइडिंग खिड़की">स्लाइडिंग खिड़की</option>
+                            <option value="स्टील रेलिंग/सिढ़ी">स्टील रेलिंग / सिढ़ी</option>
+                            <option value="जीआई चौखट">जीआई चौखट</option>
+                            <option value="सभी तरह के ग्लास">सभी तरह के ग्लास</option>
+                            <option value="हार्डवेयर स्टोर्स एवं बिजली वायरिंग सामान">हार्डवेयर स्टोर्स एवं बिजली वायरिंग सामान</option>
+                            <option value="नव वर्ष धमाका 2027 ऑफर्स">नव वर्ष धमाका 2027 ऑफर्स</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-slate-700 mb-1">संदेश / साइज (Message)</label>
+                        <textarea id="custMsg" rows="3" placeholder="साइज, संख्या या अन्य जानकारी लिखें..."
+                                  class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-royalBlue focus:ring-2 focus:ring-royalBlue/20 outline-none text-sm"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold py-3.5 rounded-xl shadow-lg transition flex items-center justify-center gap-2 text-base">
+                        <i class="fab fa-whatsapp text-xl"></i> WhatsApp पर पूछताछ भेजें
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Clean Footer -->
+    <footer id="contact" class="bg-navyDeep text-slate-300 pt-14 pb-24 md:pb-10 px-4 border-t-4 border-gold">
+        <div class="max-w-7xl mx-auto grid sm:grid-cols-2 lg:grid-cols-3 gap-10 pb-10 border-b border-white/10">
+            <div>
+                <h3 class="text-xl font-black text-gold-gradient mb-2">शंकर हार्डवेयर एल्युमिनियम एण्ड ग्लास हाउस</h3>
+                <p class="text-sm text-slate-400 mb-4">विश्वसनीयता एवं गुणवत्ता का प्रतीक | एक बार सेवा का मौका अवश्य दें...</p>
+                <span class="inline-block bg-crimsonRich/80 border border-gold/50 text-goldLight text-xs font-extrabold px-3 py-1.5 rounded-lg">
+                    🎉 नव वर्ष धमाका 2027
+                </span>
+            </div>
+
+            <div>
+                <h4 class="font-bold text-white text-base mb-3">उपलब्ध सेवाएं</h4>
+                <ul class="space-y-1.5 text-sm text-slate-400">
+                    <li>• लेमिनेशन, फाइबर व एल्युमिनियम दरवाजा</li>
+                    <li>• स्लाइडिंग खिड़की व स्टील रेलिंग / सिढ़ी</li>
+                    <li>• जीआई चौखट व सभी तरह के ग्लास</li>
+                    <li>• हार्डवेयर स्टोर्स एवं बिजली वायरिंग सामान</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="font-bold text-white text-base mb-3">संपर्क सूत्र</h4>
+                <ul class="space-y-2.5 text-sm">
+                    <li><i class="fas fa-user-tie text-gold mr-2"></i> <strong>प्रो० :</strong> राजीव कुमार</li>
+                    <li><i class="fas fa-map-marker-alt text-gold mr-2"></i> <strong>पता :</strong> बलहपुर पुनर्वास, बेगूसराय, बिहार</li>
+                    <li>
+                        <a href="tel:7549270574" class="hover:text-goldLight font-bold text-white">
+                            <i class="fas fa-phone-alt text-gold mr-2"></i> 7549270574
+                        </a>
+                        <span class="mx-2 text-slate-500">|</span>
+                        <a href="tel:6203309916" class="hover:text-goldLight font-bold text-white">
+                            6203309916
+                        </a>
+                    </li>
+                </ul>
+                <div class="flex items-center gap-3 mt-5">
+                    <a href="https://wa.me/917549270574" target="_blank" rel="noopener noreferrer"
+                       class="w-10 h-10 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white flex items-center justify-center transition shadow-md" title="WhatsApp">
+                        <i class="fab fa-whatsapp text-lg"></i>
+                    </a>
+                    <a href="https://www.facebook.com/profile.php?id=61598179624607" target="_blank" rel="noopener noreferrer"
+                       class="w-10 h-10 rounded-xl bg-[#1877F2] hover:bg-blue-600 text-white flex items-center justify-center transition shadow-md" title="Facebook">
+                        <i class="fab fa-facebook-f text-lg"></i>
+                    </a>
+                    <a href="tel:7549270574"
+                       class="w-10 h-10 rounded-xl btn-gold flex items-center justify-center transition shadow-md" title="Call Now">
+                        <i class="fas fa-phone-alt"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto pt-6 text-center text-xs text-slate-500">
+            © 2027 शंकर हार्डवेयर एल्युमिनियम एण्ड ग्लास हाउस | बलहपुर पुनर्वास, बेगूसराय, बिहार
+        </div>
+    </footer>
+
+    <!-- 9. Floating WhatsApp and Call Buttons -->
+    <div class="fixed bottom-4 right-4 z-40 flex flex-col gap-3">
+        <a href="https://wa.me/917549270574?text=नमस्ते%20शंकर%20हार्डवेयर,%20मुझे%20जानकारी%20चाहिए।"
+           target="_blank" rel="noopener noreferrer"
+           class="w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-2xl flex items-center justify-center text-2xl transition hover:scale-110"
+           title="WhatsApp पर पूछें">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:7549270574"
+           class="w-14 h-14 rounded-full btn-gold flex items-center justify-center text-xl shadow-2xl transition hover:scale-110"
+           title="अभी कॉल करें">
+            <i class="fas fa-phone-alt"></i>
+        </a>
+    </div>
+
+    <!-- Share Button -->
+    <button onclick="shareWebsite()" class="fixed bottom-5 left-5 z-50 bg-indigo-600 hover:bg-indigo-700 text-white font-bold px-4 py-3 rounded-full shadow-xl flex items-center gap-2 transition">
+      <i class="fa-solid fa-share-nodes text-lg"></i>
+      <span class="text-sm">शेयर करें</span>
+    </button>
+
+    <!-- Sample Catalog Popup Modal -->
+    <div id="catalogModal" class="fixed inset-0 z-[100] hidden bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
+      <div class="bg-white rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl">
+        <!-- Header -->
+        <div class="sticky top-0 bg-indigo-900 text-white px-5 py-4 flex justify-between items-center rounded-t-2xl z-10">
+          <div>
+            <h3 id="modalTitle" class="text-lg font-bold">सैंपल कैटलॉग</h3>
+            <p class="text-xs text-indigo-200">पसंद आए डिज़ाइन पर "रेट पूछें" दबाएं</p>
+          </div>
+          <button onclick="closeCatalog()" class="bg-white/20 hover:bg-white/30 text-white w-9 h-9 rounded-full font-bold text-lg">✕</button>
+        </div>
+        
+        <!-- Samples Grid -->
+        <div id="catalogItems" class="p-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <!-- JavaScript se items yahan aayenge -->
+        </div>
+      </div>
+    </div>
+
+    <script>
+        // All 8 Services Data (with All-in-One banner photo + fallback icon)
+        const servicesData = [
+            {
+                key: "lamination-door",
+                title: "लेमिनेशन दरवाजा",
+                enTitle: "Lamination Door",
+                category: "doors",
+                icon: "fa-door-closed",
+                color: "from-amber-700 to-amber-950",
+                banner: "lamination-all.jpg",
+                desc: "आकर्षक डिज़ाइन, मजबूत और टिकाऊ लेमिनेशन दरवाजे सभी साइज में उपलब्ध।"
+            },
+            {
+                key: "fiber-door",
+                title: "फाइबर दरवाजा",
+                enTitle: "Fiber Door",
+                category: "doors",
+                icon: "fa-door-open",
+                color: "from-teal-700 to-teal-950",
+                banner: "fiber-all.jpg",
+                desc: "वाटरप्रूफ, दीमक-रोधी और लंबे समय तक चलने वाले सुंदर फाइबर दरवाजे।"
+            },
+            {
+                key: "aluminium-door",
+                title: "एल्युमिनियम दरवाजा",
+                enTitle: "Aluminium Door",
+                category: "doors",
+                icon: "fa-columns",
+                color: "from-slate-600 to-slate-900",
+                banner: "aluminium-all.jpg",
+                desc: "मजबूत एल्युमिनियम फ्रेम और ग्लास के साथ मॉडर्न ऑफिस व होम दरवाजे।"
+            },
+            {
+                key: "sliding-window",
+                title: "स्लाइडिंग खिड़की",
+                enTitle: "Sliding Window",
+                category: "window-railing",
+                icon: "fa-window-maximize",
+                color: "from-sky-700 to-blue-950",
+                banner: "window-all.jpg",
+                desc: "स्मूथ स्लाइडिंग चैनल, मच्छरदानी जाली और बेहतरीन फिनिशिंग वाली खिड़कियाँ।"
+            },
+            {
+                key: "steel-railing",
+                title: "स्टील रेलिंग/सिढ़ी",
+                enTitle: "Steel Railing / Staircase",
+                category: "window-railing",
+                icon: "fa-bars-staggered",
+                color: "from-zinc-600 to-zinc-900",
+                banner: "railing-all.jpg",
+                desc: "छत, बालकनी और सीढ़ी के लिए चमकदार व मजबूत स्टेनलेस स्टील रेलिंग।"
+            },
+            {
+                key: "gi-chaukhat",
+                title: "जीआई चौखट",
+                enTitle: "GI Chaukhat",
+                category: "window-railing",
+                icon: "fa-vector-square",
+                color: "from-indigo-700 to-indigo-950",
+                banner: "chaukhat-all.jpg",
+                desc: "जंग-रोधी और दीमक से सुरक्षित मजबूत जीआई चौखट उचित मूल्य पर।"
+            },
+            {
+                key: "glass",
+                title: "सभी तरह के ग्लास",
+                enTitle: "All Types of Glass",
+                category: "glass-hardware",
+                icon: "fa-layer-group",
+                color: "from-cyan-700 to-teal-950",
+                banner: "glass-all.jpg",
+                desc: "हमारे यहाँ सभी तरह के ग्लास (टफन, डिजाइनर, खिड़की ग्लास) उचित मूल्य पर उपलब्ध हैं।"
+            },
+            {
+                key: "hardware",
+                title: "हार्डवेयर स्टोर्स",
+                enTitle: "Hardware & Electrical",
+                category: "glass-hardware",
+                icon: "fa-plug-circle-bolt",
+                color: "from-emerald-700 to-emerald-950",
+                banner: "hardware-all.jpg",
+                desc: "हमारे यहाँ हार्डवेयर एवं बिजली वायरिंग से संबंधित सभी सामान मिलता है।"
+            }
+        ];
+
+        // Sabhi 8 Facilities ka Sample Catalog Data (All-in-One + Category Wise)
+        const catalogData = {
+            'lamination-door': {
+                title: 'लेमिनेशन दरवाजा - सैंपल कैटलॉग',
+                items: [
+                    { name: 'सभी लेमिनेशन डोर डिज़ाइन (All-in-One)', desc: 'हमारे यहाँ सभी तरह के लेमिनेशन दरवाजे सभी साइज में उपलब्ध हैं।', img: 'lamination-all.jpg', fallback: 'https://placehold.co/600x260/b45309/ffffff?text=All+Lamination+Doors', full: true },
+                    { name: 'वुडन टेक्सचर लेमिनेशन डोर', desc: 'साइज: 30x80, 32x80 इंच | वाटर रेजिस्टेंट', img: 'lamination-wooden.jpg', fallback: 'https://placehold.co/400x260/b45309/ffffff?text=Wooden+Lamination+Door' },
+                    { name: 'मॉडर्न लाइन डिज़ाइन डोर', desc: 'आकर्षक मैट फिनिश | सभी कलर उपलब्ध', img: 'lamination-modern.jpg', fallback: 'https://placehold.co/400x260/92400e/ffffff?text=Modern+Line+Door' },
+                    { name: 'ग्लॉसी माइका लेमिनेशन डोर', desc: 'मजबूत फ्रेम और स्क्रैच-प्रूफ सतह', img: 'lamination-glossy.jpg', fallback: 'https://placehold.co/400x260/78350f/ffffff?text=Glossy+Lamination+Door' },
+                    { name: '3D प्रिंटेड लेमिनेशन डोर', desc: 'बेडरूम और मेन गेट के लिए बेस्ट', img: 'lamination-3d.jpg', fallback: 'https://placehold.co/400x260/d97706/ffffff?text=3D+Lamination+Door' }
+                ]
+            },
+            'fiber-door': {
+                title: 'फाइबर दरवाजा - सैंपल कैटलॉग',
+                items: [
+                    { name: 'सभी फाइबर डोर डिज़ाइन (All-in-One)', desc: 'वाटरप्रूफ और दीमक-रोधी फाइबर दरवाजे।', img: 'fiber-all.jpg', fallback: 'https://placehold.co/600x260/0f766e/ffffff?text=All+Fiber+Doors', full: true },
+                    { name: 'बाथरूम फाइबर डोर (वाटरप्रूफ)', desc: 'सीलन और दीमक से सुरक्षित', img: 'fiber-bathroom.jpg', fallback: 'https://placehold.co/400x260/0f766e/ffffff?text=Bathroom+Fiber+Door' },
+                    { name: 'वुडन फिनिश PVC फाइबर डोर', desc: 'हल्का, मजबूत और टिकाऊ डिज़ाइन', img: 'fiber-wooden.jpg', fallback: 'https://placehold.co/400x260/115e59/ffffff?text=Wood+Finish+Fiber+Door' },
+                    { name: 'प्रिंटेड डिज़ाइनर फाइबर डोर', desc: 'किचन और बाथरूम के लिए शानदार लुक', img: 'fiber-printed.jpg', fallback: 'https://placehold.co/400x260/134e4a/ffffff?text=Printed+Fiber+Door' },
+                    { name: 'ग्लास इनसेट फाइबर डोर', desc: 'स्टाइलिश और आसान सफाई', img: 'fiber-glass.jpg', fallback: 'https://placehold.co/400x260/0d9488/ffffff?text=Glass+Fiber+Door' }
+                ]
+            },
+            'aluminium-door': {
+                title: 'एल्युमिनियम दरवाजा - सैंपल कैटलॉग',
+                items: [
+                    { name: 'सभी एल्युमिनियम डोर डिज़ाइन (All-in-One)', desc: 'मजबूत एल्युमिनियम फ्रेम और ग्लास के साथ मॉडर्न दरवाजे।', img: 'aluminium-all.jpg', fallback: 'https://placehold.co/600x260/334155/ffffff?text=All+Aluminium+Doors', full: true },
+                    { name: 'ऑफिस पार्टिशन एल्युमिनियम डोर', desc: 'हेवी सेक्शन फ्रेम + क्लियर/फ्रॉस्टेड ग्लास', img: 'aluminium-office.jpg', fallback: 'https://placehold.co/400x260/334155/ffffff?text=Office+Aluminium+Door' },
+                    { name: 'ACP शीट एल्युमिनियम डोर', desc: 'मजबूत, मौसम-रोधी और मॉडर्न लुक', img: 'aluminium-acp.jpg', fallback: 'https://placehold.co/400x260/1e293b/ffffff?text=ACP+Aluminium+Door' },
+                    { name: 'हाफ ग्लास एल्युमिनियम डोर', desc: 'दुकान और घर दोनों के लिए बेहतरीन', img: 'aluminium-halfglass.jpg', fallback: 'https://placehold.co/400x260/475569/ffffff?text=Half+Glass+Door' }
+                ]
+            },
+            'sliding-window': {
+                title: 'स्लाइडिंग खिड़की - सैंपल कैटलॉग',
+                items: [
+                    { name: 'सभी स्लाइडिंग विंडो डिज़ाइन (All-in-One)', desc: 'स्मूथ स्लाइडिंग चैनल और मच्छरदानी जाली सहित।', img: 'window-all.jpg', fallback: 'https://placehold.co/600x260/047857/ffffff?text=All+Sliding+Windows', full: true },
+                    { name: '2-ट्रैक एल्युमिनियम स्लाइडिंग विंडो', desc: 'स्मूथ रोलर और टिंटेड/क्लियर ग्लास', img: 'window-2track.jpg', fallback: 'https://placehold.co/400x260/047857/ffffff?text=2-Track+Sliding+Window' },
+                    { name: '3-ट्रैक विंडो (मच्छरदानी जाली सहित)', desc: 'मच्छरों से सुरक्षा + पूरी हवा और रोशनी', img: 'window-3track.jpg', fallback: 'https://placehold.co/400x260/065f46/ffffff?text=3-Track+Mesh+Window' },
+                    { name: 'पाउडर कोटेड ब्लैक/ब्राउन विंडो', desc: 'प्रीमियम फिनिशिंग और जंग-रोधी', img: 'window-coated.jpg', fallback: 'https://placehold.co/400x260/064e3b/ffffff?text=Powder+Coated+Window' }
+                ]
+            },
+            'steel-railing': {
+                title: 'स्टील रेलिंग / सीढ़ी - सैंपल कैटलॉग',
+                items: [
+                    { name: 'सभी स्टील रेलिंग डिज़ाइन (All-in-One)', desc: 'छत, बालकनी और सीढ़ी के लिए चमकदार व मजबूत रेलिंग।', img: 'railing-all.jpg', fallback: 'https://placehold.co/600x260/1e293b/ffffff?text=All+Steel+Railings', full: true },
+                    { name: 'SS 304 राउंड पाइप रेलिंग', desc: 'जंग-रोधी, चमकदार और मजबूत सीढ़ी रेलिंग', img: 'railing-ss.jpg', fallback: 'https://placehold.co/400x260/1e293b/ffffff?text=SS+Pipe+Railing' },
+                    { name: 'टफन ग्लास + स्टील रेलिंग', desc: 'बालकनी और छत के लिए लग्ज़री डिज़ाइन', img: 'railing-glass.jpg', fallback: 'https://placehold.co/400x260/334155/ffffff?text=Glass+Steel+Railing' },
+                    { name: 'मॉडर्न बालकनी ग्रिल डिज़ाइन', desc: 'मजबूत वेल्डिंग और कस्टम साइज', img: 'railing-balcony.jpg', fallback: 'https://placehold.co/400x260/0f172a/ffffff?text=Balcony+Steel+Grill' }
+                ]
+            },
+            'gi-chaukhat': {
+                title: 'GI चौखट - सैंपल कैटलॉग',
+                items: [
+                    { name: 'सभी GI चौखट डिज़ाइन (All-in-One)', desc: 'जंग-रोधी और दीमक से सुरक्षित मजबूत GI चौखट।', img: 'chaukhat-all.jpg', fallback: 'https://placehold.co/600x260/4f46e5/ffffff?text=All+GI+Chaukhat', full: true },
+                    { name: 'सिंगल रिबेट GI चौखट', desc: 'दीमक-रोधी, सीधा और मजबूत फ्रेम', img: 'chaukhat-single.jpg', fallback: 'https://placehold.co/400x260/4f46e5/ffffff?text=Single+Rebate+GI+Frame' },
+                    { name: 'डबल रिबेट GI चौखट (जाली डोर सहित)', desc: 'मेन डोर और लकड़ी/जाली दोनों के लिए', img: 'chaukhat-double.jpg', fallback: 'https://placehold.co/400x260/4338ca/ffffff?text=Double+Rebate+GI+Frame' },
+                    { name: 'खिड़की GI चौखट', desc: 'सभी स्टैंडर्ड साइज में उपलब्ध', img: 'chaukhat-window.jpg', fallback: 'https://placehold.co/400x260/3730a3/ffffff?text=Window+GI+Frame' }
+                ]
+            },
+            'glass': {
+                title: 'सभी प्रकार के ग्लास - सैंपल कैटलॉग',
+                items: [
+                    { name: 'सभी ग्लास डिज़ाइन (All-in-One)', desc: 'टफन, डिज़ाइनर और खिड़की ग्लास उचित मूल्य पर।', img: 'glass-all.jpg', fallback: 'https://placehold.co/600x260/0e7490/ffffff?text=All+Types+of+Glass', full: true },
+                    { name: 'टफन ग्लास (Toughened Glass)', desc: '8mm, 10mm, 12mm | दुकान और बालकनी के लिए', img: 'glass-toughened.jpg', fallback: 'https://placehold.co/400x260/0e7490/ffffff?text=Toughened+Glass' },
+                    { name: 'फ्रॉस्टेड / डिज़ाइनर एचिंग ग्लास', desc: 'बाथरूम, ऑफिस और खिड़की की प्राइवेसी के लिए', img: 'glass-frosted.jpg', fallback: 'https://placehold.co/400x260/155e75/ffffff?text=Frosted+Glass' },
+                    { name: 'ब्राउन / ब्लू / ग्रीन टिंटेड ग्लास', desc: 'धूप और गर्मी से बचाव', img: 'glass-tinted.jpg', fallback: 'https://placehold.co/400x260/164e63/ffffff?text=Tinted+Glass' }
+                ]
+            },
+            'hardware': {
+                title: 'हार्डवेयर और इलेक्ट्रिकल - सैंपल कैटलॉग',
+                items: [
+                    { name: 'सभी हार्डवेयर व बिजली सामान (All-in-One)', desc: 'दरवाजे की फिटिंग और वायरिंग का पूरा सामान।', img: 'hardware-all.jpg', fallback: 'https://placehold.co/600x260/047857/ffffff?text=All+Hardware+Items', full: true },
+                    { name: 'डोर लॉक, हैंडल और कब्जे (Hinges)', desc: 'स्टील और ब्रास के मजबूत ब्रांडेड आइटम', img: 'hardware-locks.jpg', fallback: 'https://placehold.co/400x260/047857/ffffff?text=Locks+and+Handles' },
+                    { name: 'टॉवर बोल्ट, डोर क्लोज़र और स्क्रू', desc: 'दरवाजे और खिड़की की पूरी फिटिंग', img: 'hardware-fittings.jpg', fallback: 'https://placehold.co/400x260/065f46/ffffff?text=Door+Fittings' },
+                    { name: 'स्विच, बोर्ड, वायर और LED लाइट', desc: 'घर की वायरिंग और इलेक्ट्रिकल सामान', img: 'hardware-electrical.jpg', fallback: 'https://placehold.co/400x260/064e3b/ffffff?text=Electrical+Items' }
+                ]
+            }
+        };
+
+        // Render Services Cards
+        const servicesGrid = document.getElementById('servicesGrid');
+        function renderServices(filter = 'all') {
+            servicesGrid.innerHTML = '';
+            const filtered = filter === 'all' ? servicesData : servicesData.filter(s => s.category === filter);
+
+            filtered.forEach(item => {
+                const waText = encodeURIComponent(`नमस्ते शंकर हार्डवेयर, मुझे "${item.title}" के रेट और डिज़ाइन के बारे में जानकारी चाहिए।`);
+                const card = document.createElement('div');
+                card.className = 'service-card bg-white rounded-2xl border border-slate-200 overflow-hidden flex flex-col justify-between shadow-sm';
+                card.innerHTML = `
+                    <div>
+                        <div class="h-40 bg-gradient-to-br ${item.color} flex items-center justify-center relative overflow-hidden">
+                            <img src="${item.banner}" alt="${item.title}" 
+                                 onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" 
+                                 class="w-full h-full object-cover">
+                            <i class="fas ${item.icon} text-white/95 text-5xl drop-shadow-md hidden"></i>
+                            <span class="absolute top-3 right-3 bg-gold text-navyDeep text-[10px] font-black px-2.5 py-0.5 rounded-full">उपलब्ध</span>
+                        </div>
+                        <div class="p-5">
+                            <div class="text-xs font-bold text-crimsonRich uppercase tracking-wide mb-1">${item.enTitle}</div>
+                            <h3 class="text-lg font-extrabold text-navyDeep mb-2">${item.title}</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">${item.desc}</p>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="px-5 pb-3 flex gap-2">
+                            <a href="https://wa.me/917549270574?text=${waText}" target="_blank" rel="noopener noreferrer"
+                               class="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold py-2.5 px-3 rounded-xl text-center transition flex items-center justify-center gap-1.5">
+                                <i class="fab fa-whatsapp text-sm"></i> रेट पूछें
+                            </a>
+                            <a href="tel:7549270574"
+                               class="bg-slate-100 hover:bg-gold hover:text-navyDeep text-slate-700 text-xs font-bold py-2.5 px-3.5 rounded-xl transition flex items-center justify-center" title="कॉल करें">
+                                <i class="fas fa-phone-alt"></i>
+                            </a>
+                        </div>
+                        <div class="px-5 pb-5">
+                            <button onclick="openCatalog('${item.key}')" 
+                                    class="w-full bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 font-bold py-2.5 rounded-xl text-xs transition flex items-center justify-center gap-1.5">
+                                <i class="fas fa-images"></i> सैंपल कैटलॉग देखें
+                            </button>
+                        </div>
+                    </div>
+                `;
+                servicesGrid.appendChild(card);
+            });
+        }
+        renderServices();
+
+        // Filter Tab Click Handlers
+        const filterTabs = document.querySelectorAll('.filter-tab');
+        filterTabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                filterTabs.forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+                renderServices(tab.dataset.filter);
+            });
+        });
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // WhatsApp Inquiry Form Submission
+        document.getElementById('whatsappForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const name = document.getElementById('custName').value.trim();
+            const phone = document.getElementById('custPhone').value.trim();
+            const service = document.getElementById('custService').value;
+            const msg = document.getElementById('custMsg').value.trim();
+
+            const fullText = `नमस्ते शंकर हार्डवेयर एल्युमिनियम एण्ड ग्लास हाउस,%0A*नव वर्ष धमाका 2027 पूछताछ*%0A----------------------%0A*नाम:* ${encodeURIComponent(name)}%0A*मोबाइल:* ${encodeURIComponent(phone)}%0A*सेवा/सामान:* ${encodeURIComponent(service)}%0A*संदेश:* ${encodeURIComponent(msg || 'कृपया रेट और पूरी जानकारी दें।')}`;
+
+            window.open(`https://wa.me/917549270574?text=${fullText}`, '_blank');
+        });
+
+        // Share Website Function
+        function shareWebsite() {
+            const shareText = 'शंकर हार्डवेयर एल्युमिनियम एण्ड ग्लास हाउस - बेगूसराय में दरवाजे, खिड़की, स्टील रेलिंग, ग्लास और हार्डवेयर के लिए बेस्ट दुकान। अभी देखें:\n' + window.location.href;
+
+            if (navigator.share && window.location.protocol !== 'file:') {
+                navigator.share({
+                    title: 'शंकर हार्डवेयर एल्युमिनियम एण्ड ग्लास हाउस',
+                    text: 'बेगूसराय में दरवाजे, खिड़की, स्टील रेलिंग, ग्लास और हार्डवेयर के लिए बेस्ट दुकान।',
+                    url: window.location.href
+                }).catch(() => {});
+            } else if (navigator.clipboard && window.location.protocol !== 'file:') {
+                navigator.clipboard.writeText(window.location.href).then(() => {
+                    alert('वेबसाइट का लिंक कॉपी हो गया है! अब कहीं भी शेयर करें।');
+                });
+            } else {
+                prompt('लिंक कॉपी करने के लिए Ctrl + C दबाएं और फिर WhatsApp/Facebook पर पेस्ट करें:', shareText);
+            }
+        }
+
+        // Open Catalog Modal Function (All-in-One full width + category wise grid)
+        function openCatalog(categoryKey) {
+            const data = catalogData[categoryKey];
+            if (!data) return;
+
+            document.getElementById('modalTitle').textContent = data.title;
+            const container = document.getElementById('catalogItems');
+            container.innerHTML = '';
+
+            data.items.forEach(item => {
+                const waText = encodeURIComponent(`नमस्ते शंकर हार्डवेयर, मुझे कैटलॉग में देखा गया ये सैंपल पसंद आया: *${item.name}*. कृपया इसका रेट और पूरी जानकारी दें।`);
+                const spanClass = item.full ? 'sm:col-span-2 bg-indigo-50 border-indigo-200' : 'bg-slate-50';
+                const imgHeight = item.full ? 'h-52' : 'h-40';
+
+                container.innerHTML += `
+                    <div class="border rounded-xl overflow-hidden shadow-sm hover:shadow-md transition ${spanClass}">
+                        <img src="${item.img}" alt="${item.name}" 
+                             onerror="this.onerror=null; this.src='${item.fallback}';"
+                             class="w-full ${imgHeight} object-cover">
+                        <div class="p-3">
+                            <h4 class="font-bold text-slate-800 text-sm">${item.name}</h4>
+                            <p class="text-xs text-slate-500 mt-1">${item.desc}</p>
+                            <a href="https://wa.me/917549270574?text=${waText}" target="_blank" rel="noopener noreferrer"
+                               class="mt-3 w-full bg-green-600 hover:bg-green-700 text-white text-xs font-bold py-2 rounded-lg flex items-center justify-center gap-1.5">
+                                <i class="fab fa-whatsapp"></i> इस डिज़ाइन का रेट पूछें
+                            </a>
+                        </div>
+                    </div>
+                `;
+            });
+
+            document.getElementById('catalogModal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeCatalog() {
+            document.getElementById('catalogModal').classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        document.getElementById('catalogModal').addEventListener('click', function(e) {
+            if (e.target === this) closeCatalog();
+        });
+    </script>
+</body>
+</html>
