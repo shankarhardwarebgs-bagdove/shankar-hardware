@@ -354,9 +354,9 @@
 
         <div class="relative rounded-3xl overflow-hidden shadow-2xl border-2 border-gold/50 bg-navyDeep">
             <!-- Slideshow Image -->
-            <div class="relative aspect-[16/10] sm:aspect-[16/9] w-full flex items-center justify-center bg-slate-900">
+            <div class="relative aspect-[4/3] sm:aspect-[16/10] w-full flex items-center justify-center bg-slate-900 overflow-hidden">
                 <img id="slideImage" src="slide1.jpg" alt="Door Design"
-                     class="w-full h-full object-contain transition-opacity duration-500">
+                     class="w-full h-full object-cover object-center transition-opacity duration-500">
                 
                 <!-- Design Number Badge -->
                 <div id="slideBadge"
@@ -1007,10 +1007,21 @@ document.getElementById("waModal").classList.remove("hidden");
                 `;
             });
 
-            if (typeof applyTranslationToElement === 'function' && currentLang === 'en') {
-                applyTranslationToElement(document.getElementById('catalogModal'));
+            // Popup khulte hi agar English mode ON hai, to turant translate karein
+            if (currentLang === 'en') {
+                const modalEl = document.getElementById('catalogModal');
+                const walker = document.createTreeWalker(modalEl, NodeFilter.SHOW_TEXT, null, false);
+                let node;
+                while ((node = walker.nextNode())) {
+                    let txt = node.nodeValue;
+                    for (const hi of sortedKeys) {
+                        if (txt.includes(hi)) {
+                            txt = txt.replaceAll(hi, translations[hi]);
+                        }
+                    }
+                    node.nodeValue = txt;
+                }
             }
-
             document.getElementById('catalogModal').classList.remove('hidden');
             document.body.style.overflow = 'hidden';
         }
@@ -1107,6 +1118,105 @@ document.getElementById("waModal").classList.remove("hidden");
 let currentLang = 'hi';
 
 const translations = {
+// === CATALOG MODAL & PDF BUTTONS ===
+  "पसंद आए डिज़ाइन पर \"रेट पूछें\" दबाएं": "Click \"Ask Price\" on any design you like",
+  "इस डिज़ाइन का रेट पूछें": "Ask Price for this Design",
+  "पूरा 112-पेज लेमिनेशन डोर कैटलॉग (PDF) देखें / डाउनलोड करें": "View / Download Full 112-Page Lamination Door Catalog (PDF)",
+  "पूरा पाइप & फिटिंग्स प्राइस लिस्ट (21-पेज PDF) देखें / डाउनलोड करें": "View / Download Full Pipes & Fittings Price List (21-Page PDF)",
+
+  // Catalog Items - Lamination Door
+  "सभी लेमिनेशन डोर डिज़ाइन (All-in-One)": "All Lamination Door Designs (All-in-One)",
+  "हमारे यहाँ सभी तरह के लेमिनेशन दरवाजे सभी साइज में उपलब्ध हैं।": "All types of lamination doors are available here in all sizes.",
+  "वुडन टेक्सचर लेमिनेशन डोर": "Wooden Texture Lamination Door",
+  "साइज: 30x80, 32x80 इंच | वाटर रेजिस्टेंट": "Size: 30x80, 32x80 inch | Water Resistant",
+  "मॉडर्न लाइन डिज़ाइन डोर": "Modern Line Design Door",
+  "आकर्षक मैट फिनिश | सभी कलर उपलब्ध": "Attractive Matte Finish | All Colors Available",
+  "ग्लॉसी माइका लेमिनेशन डोर": "Glossy Mica Lamination Door",
+  "मजबूत फ्रेम और स्क्रैच-प्रूफ सतह": "Strong Frame and Scratch-Proof Surface",
+  "3D प्रिंटेड लेमिनेशन डोर": "3D Printed Lamination Door",
+  "बेडरूम और मेन गेट के लिए बेस्ट": "Best for Bedroom and Main Gate",
+
+  // Catalog Items - Fiber Door
+  "सभी फाइबर डोर डिज़ाइन (All-in-One)": "All Fiber Door Designs (All-in-One)",
+  "वाटरप्रूफ और दीमक-रोधी फाइबर दरवाजे।": "Waterproof and Termite-Resistant Fiber Doors.",
+  "बाथरूम फाइबर डोर (वाटरप्रूफ)": "Bathroom Fiber Door (Waterproof)",
+  "सीलन और दीमक से सुरक्षित": "Protected from Dampness and Termites",
+  "वुडन फिनिश PVC फाइबर डोर": "Wood Finish PVC Fiber Door",
+  "हल्का, मजबूत और टिकाऊ डिज़ाइन": "Lightweight, Strong and Durable Design",
+  "प्रिंटेड डिज़ाइनर फाइबर डोर": "Printed Designer Fiber Door",
+  "किचन और बाथरूम के लिए शानदार लुक": "Great Look for Kitchen and Bathroom",
+  "ग्लास इनसेट फाइबर डोर": "Glass Inset Fiber Door",
+  "स्टाइलिश और आसान सफाई": "Stylish and Easy to Clean",
+
+  // Catalog Items - Aluminium Door
+  "सभी एल्युमिनियम डोर डिज़ाइन (All-in-One)": "All Aluminium Door Designs (All-in-One)",
+  "मजबूत एल्युमिनियम फ्रेम और ग्लास के साथ मॉडर्न दरवाजे।": "Modern doors with strong aluminium frame and glass.",
+  "ऑफिस पार्टिशन एल्युमिनियम डोर": "Office Partition Aluminium Door",
+  "हेवी सेक्शन फ्रेम + क्लियर/फ्रॉस्टेड ग्लास": "Heavy Section Frame + Clear/Frosted Glass",
+  "ACP शीट एल्युमिनियम डोर": "ACP Sheet Aluminium Door",
+  "मजबूत, मौसम-रोधी और मॉडर्न लुक": "Strong, Weather-Resistant and Modern Look",
+  "हाफ ग्लास एल्युमिनियम डोर": "Half Glass Aluminium Door",
+  "दुकान और घर दोनों के लिए बेहतरीन": "Best for Both Shop and Home",
+
+  // Catalog Items - Sliding Window
+  "सभी स्लाइडिंग विंडो डिज़ाइन (All-in-One)": "All Sliding Window Designs (All-in-One)",
+  "स्मूथ स्लाइडिंग चैनल और मच्छरदानी जाली सहित।": "With smooth sliding channel and mosquito net.",
+  "2-ट्रैक एल्युमिनियम स्लाइडिंग विंडो": "2-Track Aluminium Sliding Window",
+  "स्मूथ रोलर और टिंटेड/क्लियर ग्लास": "Smooth Roller and Tinted/Clear Glass",
+  "3-ट्रैक विंडो (मच्छरदानी जाली सहित)": "3-Track Window (with Mosquito Mesh)",
+  "मच्छरों से सुरक्षा + पूरी हवा और रोशनी": "Protection from Mosquitoes + Full Air & Light",
+  "पाउडर कोटेड ब्लैक/ब्राउन विंडो": "Powder Coated Black/Brown Window",
+  "प्रीमियम फिनिशिंग और जंग-रोधी": "Premium Finishing and Rust-Proof",
+
+  // Catalog Items - Steel Railing
+  "सभी स्टील रेलिंग डिज़ाइन (All-in-One)": "All Steel Railing Designs (All-in-One)",
+  "छत, बालकनी और सीढ़ी के लिए चमकदार व मजबूत रेलिंग।": "Shiny and strong railing for roof, balcony and staircase.",
+  "SS 304 राउंड पाइप रेलिंग": "SS 304 Round Pipe Railing",
+  "जंग-रोधी, चमकदार और मजबूत सीढ़ी रेलिंग": "Rust-proof, Shiny and Strong Staircase Railing",
+  "टफन ग्लास + स्टील रेलिंग": "Toughened Glass + Steel Railing",
+  "बालकनी और छत के लिए लग्ज़री डिज़ाइन": "Luxury Design for Balcony and Roof",
+  "मॉडर्न बालकनी ग्रिल डिज़ाइन": "Modern Balcony Grill Design",
+  "मजबूत वेल्डिंग और कस्टम साइज": "Strong Welding and Custom Size",
+
+  // Catalog Items - GI Chaukhat
+  "सभी GI चौखट डिज़ाइन (All-in-One)": "All GI Chaukhat Designs (All-in-One)",
+  "जंग-रोधी और दीमक से सुरक्षित मजबूत GI चौखट।": "Rust-proof and termite-safe strong GI door frame.",
+  "सिंगल रिबेट GI चौखट": "Single Rebate GI Frame",
+  "दीमक-रोधी, सीधा और मजबूत फ्रेम": "Termite-Proof, Straight and Strong Frame",
+  "डबल रिबेट GI चौखट (जाली डोर सहित)": "Double Rebate GI Frame (with Mesh Door)",
+  "मेन डोर और लकड़ी/जाली दोनों के लिए": "For Both Main Door and Wood/Mesh Door",
+  "खिड़की GI चौखट": "Window GI Frame",
+  "सभी स्टैंडर्ड साइज में उपलब्ध": "Available in All Standard Sizes",
+
+  // Catalog Items - Glass
+  "सभी ग्लास डिज़ाइन (All-in-One)": "All Glass Designs (All-in-One)",
+  "टफन, डिज़ाइनर और खिड़की ग्लास उचित मूल्य पर।": "Toughened, designer and window glass at fair price.",
+  "टफन ग्लास (Toughened Glass)": "Toughened Glass",
+  "8mm, 10mm, 12mm | दुकान और बालकनी के लिए": "8mm, 10mm, 12mm | For Shop and Balcony",
+  "फ्रॉस्टेड / डिज़ाइनर एचिंग ग्लास": "Frosted / Designer Etching Glass",
+  "बाथरूम, ऑफिस और खिड़की की प्राइवेसी के लिए": "For Bathroom, Office and Window Privacy",
+  "ब्राउन / ब्लू / ग्रीन टिंटेड ग्लास": "Brown / Blue / Green Tinted Glass",
+  "धूप और गर्मी से बचाव": "Protection from Sun and Heat",
+
+  // Catalog Items - Hardware
+  "सभी हार्डवेयर व बिजली सामान (All-in-One)": "All Hardware & Electrical Items (All-in-One)",
+  "दरवाजे की फिटिंग और वायरिंग का पूरा सामान।": "Complete door fitting and wiring items.",
+  "डोर लॉक, हैंडल और कब्जे (Hinges)": "Door Locks, Handles & Hinges",
+  "स्टील और ब्रास के मजबूत ब्रांडेड आइटम": "Strong Branded Steel and Brass Items",
+  "टॉवर बोल्ट, डोर क्लोज़र और स्क्रू": "Tower Bolt, Door Closer & Screws",
+  "दरवाजे और खिड़की की पूरी फिटिंग": "Complete Door and Window Fittings",
+  "स्विच, बोर्ड, वायर और LED लाइट": "Switch, Board, Wire & LED Light",
+  "घर की वायरिंग और इलेक्ट्रिकल सामान": "Home Wiring and Electrical Items",
+
+  // Slideshow & Location
+  "नए डिज़ाइन (New Arrival)": "New Arrival",
+  "लेमिनेशन दरवाजा 28+ डिज़ाइन गैलरी": "Lamination Door 28+ Design Gallery",
+  "SP-504 से SP-587 तक सभी डिज़ाइन अपने आप बदलेंगे": "All designs from SP-504 to SP-587 will change automatically",
+  "कोई भी डिज़ाइन पसंद आए तो WhatsApp पर नंबर बताएं": "If you like any design, share its number on WhatsApp",
+  "पूरा 112-पेज PDF देखें": "View Full 112-Page PDF",
+  "हमारी लोकेशन (Our Location)": "Our Location",
+  "दुकान पर सीधे पहुँचें": "Visit Our Shop Directly",
+  "Google Maps पर रास्ता देखें": "Get Directions on Google Maps",
 // Marquee Ribbon
   "हार्डवेयर एवं बिजली वायरिंग से संबंधित सभी सामान मिलता है": "All hardware and electrical wiring items are available here.",
   "संपर्क करें:": "Contact:",
