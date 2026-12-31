@@ -173,6 +173,9 @@
 
                 <!-- Action Buttons & Mobile Menu -->
                 <div class="flex items-center gap-2 sm:gap-3">
+<button id="langToggle" onclick="toggleLanguage()" class="bg-slate-100 hover:bg-slate-200 text-navyDeep text-xs sm:text-sm font-extrabold px-3 py-2 rounded-xl border border-slate-300 transition">
+  English
+</button>
                     <a href="https://wa.me/917549270574?text=नमस्ते%20शंकर%20हार्डवेयर,%20मुझे%20नव%20वर्ष%20धमाका%202027%20के%20ऑफर्स%20के%20बारे%20में%20जानकारी%20चाहिए।"
                        target="_blank" rel="noopener noreferrer"
                        class="hidden sm:inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold px-4 py-2.5 rounded-xl shadow transition">
@@ -276,8 +279,8 @@
                     <div class="bg-crimsonDeep/85 rounded-2xl p-4 border border-gold/50 text-center">
                         <div class="text-xs text-goldLight font-semibold mb-1">सीधे संपर्क करें (Call / WhatsApp)</div>
                         <div class="flex flex-wrap justify-center gap-x-4 gap-y-1 text-lg sm:text-xl font-black text-white">
-                            <a href="tel:7549270574" class="hover:text-goldLight transition"><i class="fas fa-phone-volume text-gold mr-1"></i>7549270574</a>
-                            <a href="tel:6203309916" class="hover:text-goldLight transition"><i class="fas fa-phone-volume text-gold mr-1"></i>6203309916</a>
+                            <a href="tel:7549270574" class="direct-call hover:text-goldLight transition"><i class="fas fa-phone-volume text-gold mr-1"></i>7549270574</a>
+<a href="tel:6203309916" class="direct-call hover:text-goldLight transition"><i class="fas fa-phone-volume text-gold mr-1"></i>6203309916</a>
                         </div>
                     </div>
                 </div>
@@ -503,7 +506,42 @@
             </div>
         </div>
     </section>
+<!-- Location Map Section -->
+<section id="location" class="py-16 px-4 bg-white border-t border-slate-200">
+    <div class="max-w-6xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+            <span class="inline-block bg-royalBlue/10 text-royalBlue font-extrabold text-xs sm:text-sm px-4 py-1.5 rounded-full mb-3">
+                हमारी लोकेशन (Our Location)
+            </span>
+            <h2 class="text-2xl sm:text-4xl font-black text-navyDeep mb-2">
+                दुकान पर सीधे पहुँचें
+            </h2>
+            <p class="text-slate-600 text-sm sm:text-base">
+                <strong>बलहपुर पुनर्वास, बेगूसराय, बिहार</strong>
+            </p>
+        </div>
 
+        <div class="rounded-3xl overflow-hidden shadow-xl border-2 border-gold/40 bg-slate-100">
+            <iframe
+                src="https://www.google.com/maps?q=Balhapur+Punarwas,+Begusarai,+Bihar&output=embed"
+                width="100%"
+                height="400"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+
+        <div class="text-center mt-6">
+            <a href="https://maps.app.goo.gl/AmQGQc7TGRvQdvoy5?g_st=awb"
+               target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 btn-gold px-7 py-3 rounded-xl font-extrabold text-sm sm:text-base shadow-lg">
+                <i class="fas fa-directions text-lg"></i> Google Maps पर रास्ता देखें
+            </a>
+        </div>
+    </div>
+</section>
     <!-- 8. Clean Footer -->
     <footer id="contact" class="bg-navyDeep text-slate-300 pt-14 pb-24 md:pb-10 px-4 border-t-4 border-gold">
         <div class="max-w-7xl mx-auto grid sm:grid-cols-2 lg:grid-cols-3 gap-10 pb-10 border-b border-white/10">
@@ -982,11 +1020,184 @@ document.getElementById("waModal").classList.remove("hidden");
   // Website ke sabhi purane call (tel:) buttons ko is popup se jodne ke liye
   document.addEventListener("click", function (e) {
     const link = e.target.closest('a[href^="tel:"]');
-    if (link && !link.closest('#callModal')) {
+    if (link && !link.closest('#callModal') && !link.classList.contains('direct-call')) {
       e.preventDefault();
       openCallModal();
     }
   });
+</script>
+<script>
+let currentLang = 'hi';
+
+const translations = {
+// Marquee Ribbon
+  "हार्डवेयर एवं बिजली वायरिंग से संबंधित सभी सामान मिलता है": "All hardware and electrical wiring items are available here.",
+  "संपर्क करें:": "Contact:",
+
+  // Services Heading (split by <span>)
+  "हमारे प्रमुख": "Our Main",
+  "उत्पाद व सेवाएं": "Products & Services",
+
+  // Services Subtitle (split by <strong>)
+  "किसी भी आइटम के रेट या डिज़ाइन के बारे में जानने के लिए": "To know the price or design of any item, click",
+  "बटन दबाएं।": "button.",
+
+  // Offers Heading (split by <span>)
+  "नव वर्ष धमाका": "New Year Dhamaka",
+  // === TOP & HERO SECTION ===
+  "हमारे यहाँ सभी तरह के ग्लास उचित मूल्य पर उपलब्ध है ।": "All types of glass available at reasonable prices.",
+  "हमारे यहाँ सभी तरह के ग्लास उचित मूल्य पर उपलब्ध है।": "All types of glass available at reasonable prices.",
+  "हमारे यहाँ सभी तरह के ग्लास (टफन, डिजाइनर, खिड़की ग्लास) उचित मूल्य पर उपलब्ध हैं।": "All types of glass (toughened, designer, window glass) available at reasonable prices.",
+  "हमारे यहाँ सभी तरह के ग्लास उचित मूल्य पर उपलब्ध है — खिड़की, दरवाजा, पार्टीशन और डिजाइनर ग्लास।": "All types of glass available at reasonable prices — window, door, partition and designer glass.",
+  "हमारे यहाँ हार्डवेयर एवं बिजली वायरिंग से संबंधित सभी सामान मिलता है।": "All hardware and electrical wiring items are available here.",
+  "नोट : हमारे यहाँ हार्डवेयर एवं बिजली वायरिंग से संबंधित सभी सामान मिलता है।": "Note: All hardware and electrical wiring items are available here.",
+  "नोट: हमारे यहाँ हार्डवेयर एवं बिजली वायरिंग से संबंधित सभी सामान एक ही दुकान पर उपलब्ध है।": "Note: All hardware and electrical wiring items are available under one roof.",
+  "नोट :": "Note:",
+  "नोट:": "Note:",
+  "प्रो० : राजीव कुमार": "Prop: Rajiv Kumar",
+  "प्रो० :": "Prop:",
+  "राजीव कुमार": "Rajiv Kumar",
+  "शंकर हार्डवेयर": "Shankar Hardware",
+  "एल्युमिनियम एण्ड ग्लास हाउस": "Aluminium & Glass House",
+  "बलहपुर पुनर्वास, बेगूसराय, बिहार": "Balhapur Punarwas, Begusarai, Bihar",
+  "बलहपुर पुनर्वास, बेगूसराय": "Balhapur Punarwas, Begusarai",
+  "नव वर्ष धमाका 2027 ऑफर्स": "New Year Dhamaka 2027 Offers",
+  "नव वर्ष धमाका 2027": "New Year Dhamaka 2027",
+  "नव वर्ष विशेष सुविधाएं": "New Year Special Offers",
+  "एक बार सेवा का मौका अवश्य दें...": "Give us a chance to serve you...",
+  "विश्वसनीयता एवं गुणवत्ता का प्रतीक": "Symbol of Trust & Quality",
+
+  // === SERVICES SECTION ===
+  "हमारे यहाँ की उपलब्ध सेवाएँ": "Our Available Services",
+  "हमारे प्रमुख उत्पाद व सेवाएं": "Our Main Products & Services",
+  "किसी भी आइटम के रेट या डिज़ाइन के बारे में जानने के लिए \"रेट पूछें\" या \"सैंपल कैटलॉग देखें\" बटन दबाएं।": "To know the price or design of any item, click \"Ask Price\" or \"View Sample Catalog\".",
+  "आकर्षक डिज़ाइन, मजबूत और टिकाऊ लेमिनेशन दरवाजे सभी साइज में उपलब्ध।": "Attractive design, strong and durable lamination doors available in all sizes.",
+  "वाटरप्रूफ, दीमक-रोधी और लंबे समय तक चलने वाले सुंदर फाइबर दरवाजे।": "Waterproof, termite-resistant and long-lasting beautiful fiber doors.",
+  "मजबूत एल्युमिनियम फ्रेम और ग्लास के साथ मॉडर्न ऑफिस व होम दरवाजे।": "Modern office and home doors with strong aluminium frame and glass.",
+  "स्मूथ स्लाइडिंग चैनल, मच्छरदानी जाली और बेहतरीन फिनिशिंग वाली खिड़कियाँ।": "Windows with smooth sliding channel, mosquito net and fine finishing.",
+  "छत, बालकनी और सीढ़ी के लिए चमकदार व मजबूत स्टेनलेस स्टील रेलिंग।": "Shiny and strong stainless steel railing for roof, balcony and staircase.",
+  "जंग-रोधी और दीमक से सुरक्षित मजबूत जीआई चौखट उचित मूल्य पर।": "Rust-proof and termite-safe strong GI door frame at reasonable prices.",
+  "सभी (All)": "All",
+  "दरवाजे": "Doors",
+  "खिड़की व रेलिंग": "Windows & Railing",
+  "ग्लास व हार्डवेयर": "Glass & Hardware",
+  "लेमिनेशन व फाइबर दरवाजा": "Lamination & Fiber Door",
+  "लेमिनेशन दरवाजा": "Lamination Door",
+  "फाइबर दरवाजा": "Fiber Door",
+  "एल्युमिनियम दरवाजा": "Aluminium Door",
+  "स्लाइडिंग खिड़की": "Sliding Window",
+  "स्टील रेलिंग / सिढ़ी": "Steel Railing / Staircase",
+  "स्टील रेलिंग/सिढ़ी": "Steel Railing / Staircase",
+  "जीआई चौखट": "GI Chaukhat",
+  "सभी तरह के ग्लास": "All Types of Glass",
+  "हार्डवेयर स्टोर्स एवं बिजली वायरिंग सामान": "Hardware Stores & Electrical Wiring Items",
+  "हार्डवेयर एवं बिजली वायरिंग सामान": "Hardware & Electrical Wiring Items",
+  "हार्डवेयर व वायरिंग": "Hardware & Wiring",
+  "हार्डवेयर व बिजली": "Hardware & Electrical",
+  "हार्डवेयर स्टोर्स": "Hardware Stores",
+
+  // === SPECIAL OFFERS SECTION ===
+  "विज्ञापन हाईलाइट्स (Special Offers)": "Ad Highlights (Special Offers)",
+  "विशेष त्यौहार छूट व पक्का काम": "Special Festive Discount & Quality Work",
+  "लेमिनेशन, फाइबर, एल्युमिनियम दरवाजा और स्लाइडिंग खिड़की की बुकिंग पर उचित रेट और भरोसेमंद फिटिंग।": "Fair rates and reliable fitting on booking of lamination, fiber, aluminium doors and sliding windows.",
+  "ग्लास उपलब्धता": "Glass Availability",
+  "सभी तरह के ग्लास उचित मूल्य पर": "All Types of Glass at Fair Price",
+  "ऑफर पूछें": "Ask Offer",
+  "ग्लास रेट पूछें": "Ask Glass Price",
+  "सामान की लिस्ट भेजें": "Send Item List",
+
+  // === FACEBOOK SECTION ===
+  "हमसे जुड़ें (Follow Us on Facebook)": "Connect With Us (Follow Us on Facebook)",
+  "हमारे Facebook पेज से जुड़ें": "Join Our Facebook Page",
+  "नए दरवाजे, स्लाइडिंग खिड़की, स्टील रेलिंग के ताज़ा डिज़ाइन और": "Latest designs of new doors, sliding windows, steel railings and",
+  "के ऑफर्स देखने के लिए हमें Facebook पर फॉलो करें।": "Follow us on Facebook to see the latest offers.",
+  "Facebook पर फॉलो करें": "Follow on Facebook",
+
+  // === INQUIRY FORM SECTION ===
+  "तुरंत रेट जानें": "Get Instant Price",
+  "अपना नाम, मोबाइल नंबर और सामान चुनें — बटन दबाते ही सीधे": "Enter your name, mobile number and select item — click to send directly on",
+  "पर मैसेज भेजें।": "via message.",
+  "प्रोप्राइटर": "Proprietor",
+  "पता :": "Address:",
+  "पता": "Address",
+  "मोबाइल / WhatsApp": "Mobile / WhatsApp",
+  "आपका नाम (Name) *": "Your Name *",
+  "मोबाइल नंबर (Phone) *": "Mobile Number *",
+  "कौन-सी सेवा / सामान चाहिए? *": "Which service / item do you need? *",
+  "संदेश / साइज (Message)": "Message / Size",
+  "WhatsApp पर पूछताछ भेजें": "Send Inquiry on WhatsApp",
+
+  // === FOOTER ===
+  "उपलब्ध सेवाएं": "Available Services",
+  "संपर्क सूत्र": "Contact Details",
+  "• लेमिनेशन, फाइबर व एल्युमिनियम दरवाजा": "• Lamination, Fiber & Aluminium Doors",
+  "• स्लाइडिंग खिड़की व स्टील रेलिंग / सिढ़ी": "• Sliding Window & Steel Railing / Staircase",
+  "• जीआई चौखट व सभी तरह के ग्लास": "• GI Chaukhat & All Types of Glass",
+  "• हार्डवेयर स्टोर्स एवं बिजली वायरिंग सामान": "• Hardware Stores & Electrical Wiring Items",
+
+  // === BUTTONS & COMMON ===
+  "WhatsApp पर पूछताछ करें": "Inquire on WhatsApp",
+  "WhatsApp पर संपर्क करें": "Contact on WhatsApp",
+  "WhatsApp करें": "WhatsApp Us",
+  "अभी कॉल करें": "Call Now",
+  "कॉल करें": "Call Now",
+  "सीधे संपर्क करें": "Contact Directly",
+  "शेयर करें": "Share",
+  "रेट पूछें": "Ask Price",
+  "सैंपल कैटलॉग देखें": "View Sample Catalog",
+  "सैंपल कैटलॉग": "Sample Catalog",
+  "उपलब्ध": "Available",
+  "ऑफर्स": "Offers"
+};
+
+const placeholdersHi = {
+  custName: "अपना नाम लिखें",
+  custPhone: "10 अंकों का मोबाइल नंबर",
+  custMsg: "साइज, संख्या या अन्य जानकारी लिखें..."
+};
+
+const placeholdersEn = {
+  custName: "Enter your name",
+  custPhone: "10-digit mobile number",
+  custMsg: "Write size, quantity or other details..."
+};
+
+const sortedKeys = Object.keys(translations).sort((a, b) => b.length - a.length);
+const originalTexts = new Map();
+
+function toggleLanguage() {
+  currentLang = currentLang === 'hi' ? 'en' : 'hi';
+  const btn = document.getElementById('langToggle');
+  btn.textContent = currentLang === 'hi' ? 'हिंदी ✓ | EN' : 'HI | English ✓';
+
+  // Text Nodes translate karein
+  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null, false);
+  let node;
+  while ((node = walker.nextNode())) {
+    if (!originalTexts.has(node)) {
+      originalTexts.set(node, node.nodeValue);
+    }
+    const baseText = originalTexts.get(node);
+    if (currentLang === 'hi') {
+      node.nodeValue = baseText;
+    } else {
+      let translated = baseText;
+      for (const hi of sortedKeys) {
+        if (translated.includes(hi)) {
+          translated = translated.replaceAll(hi, translations[hi]);
+        }
+      }
+      node.nodeValue = translated;
+    }
+  }
+
+  // Form input placeholders bhi translate karein
+  const pMap = currentLang === 'hi' ? placeholdersHi : placeholdersEn;
+  for (const [id, text] of Object.entries(pMap)) {
+    const el = document.getElementById(id);
+    if (el) el.placeholder = text;
+  }
+}
 </script>
 </body>
 </html>
