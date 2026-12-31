@@ -907,5 +907,49 @@
             if (e.target === this) closeCatalog();
         });
     </script>
+<!-- Dual WhatsApp Number Popup -->
+<div id="waModal" class="hidden fixed inset-0 bg-black/60 z-50 flex items-center justify-center p-4">
+  <div class="bg-white rounded-2xl max-w-sm w-full p-5 shadow-2xl text-center relative">
+    <button onclick="closeWaModal()" class="absolute top-3 right-4 text-gray-500 text-2xl font-bold">&times;</button>
+    <h3 class="text-lg font-extrabold text-gray-900 mb-1">WhatsApp पर संपर्क करें</h3>
+    <p class="text-sm text-gray-600 mb-4">कृपया Enquiry के लिए एक नंबर चुनें:</p>
+    
+    <div class="flex flex-col gap-3">
+      <a id="waLink1" href="#" target="_blank" class="bg-green-600 hover:bg-green-700 text-white py-3 px-4 rounded-xl font-bold flex items-center justify-center gap-2 transition">
+        <span>💬 नंबर 1: 7549270574</span>
+      </a>
+      <a id="waLink2" href="#" target="_blank" class="bg-green-700 hover:bg-green-800 text-white py-3 px-4 rounded-xl font-bold flex items-center justify-center gap-2 transition">
+        <span>💬 नंबर 2: 8207795954</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<script>
+  function openWaModal(customMsg) {
+    const msg = encodeURIComponent(customMsg || "नमस्ते, मुझे शंकर हार्डवेयर से रेट/जानकारी चाहिए।");
+    document.getElementById("waLink1").href = "https://wa.me/917549270574?text=" + msg;
+    document.getElementById("waLink2").href = "https://wa.me/918207795954?text=" + msg;
+    document.getElementById("waModal").classList.remove("hidden");
+  }
+  function closeWaModal() {
+    document.getElementById("waModal").classList.add("hidden");
+  }
+
+  // Website ke sabhi puraane wa.me links ko apne aap is popup se jodne ke liye
+  document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll('a[href*="wa.me/917549270574"]').forEach(function (link) {
+      link.addEventListener("click", function (e) {
+        e.preventDefault();
+        let text = "";
+        try {
+          const url = new URL(link.href);
+          text = url.searchParams.get("text") || "";
+        } catch (err) {}
+        openWaModal(text);
+      });
+    });
+  });
+</script>
 </body>
 </html>
