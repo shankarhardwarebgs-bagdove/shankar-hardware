@@ -951,5 +951,40 @@
     });
   });
 </script>
+<!-- Dual Calling Number Popup -->
+<div id="callModal" class="hidden fixed inset-0 bg-black/60 z-50 flex items-center justify-center p-4">
+  <div class="bg-white rounded-2xl max-w-sm w-full p-5 shadow-2xl text-center relative">
+    <button onclick="closeCallModal()" class="absolute top-3 right-4 text-gray-500 text-2xl font-bold">&times;</button>
+    <h3 class="text-lg font-extrabold text-gray-900 mb-1">कॉल करने के लिए चुनें</h3>
+    <p class="text-sm text-gray-600 mb-4">कृपया बात करने के लिए एक नंबर चुनें:</p>
+    
+    <div class="flex flex-col gap-3">
+      <a href="tel:+917549270574" class="bg-amber-500 hover:bg-amber-600 text-white py-3 px-4 rounded-xl font-bold flex items-center justify-center gap-2 transition">
+        <span>📞 नंबर 1: 7549270574</span>
+      </a>
+      <a href="tel:+916203309916" class="bg-amber-600 hover:bg-amber-700 text-white py-3 px-4 rounded-xl font-bold flex items-center justify-center gap-2 transition">
+        <span>📞 नंबर 2: 6203309916</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<script>
+  function openCallModal() {
+    document.getElementById("callModal").classList.remove("hidden");
+  }
+  function closeCallModal() {
+    document.getElementById("callModal").classList.add("hidden");
+  }
+
+  // Website ke sabhi purane call (tel:) buttons ko is popup se jodne ke liye
+  document.addEventListener("click", function (e) {
+    const link = e.target.closest('a[href^="tel:"]');
+    if (link && !link.closest('#callModal')) {
+      e.preventDefault();
+      openCallModal();
+    }
+  });
+</script>
 </body>
 </html>
