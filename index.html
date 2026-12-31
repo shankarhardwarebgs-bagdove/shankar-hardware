@@ -954,6 +954,7 @@ document.getElementById("waModal").classList.remove("hidden");
         }
 
         // Open Catalog Modal Function (All-in-One full width + category wise grid)
+         // Open Catalog Modal Function (All-in-One full width + category wise grid)
         function openCatalog(categoryKey) {
             const data = catalogData[categoryKey];
             if (!data) return;
@@ -961,37 +962,28 @@ document.getElementById("waModal").classList.remove("hidden");
             document.getElementById('modalTitle').textContent = data.title;
             const container = document.getElementById('catalogItems');
             container.innerHTML = '';
-if (categoryKey === 'lamination-door') {
-    container.innerHTML += `
-        <div class="sm:col-span-2">
-            <a href="lamination-catalog.pdf" target="_blank" rel="noopener noreferrer"
-               class="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-3 rounded-xl text-sm flex items-center justify-center gap-2 shadow transition">
-                <i class="fas fa-file-pdf text-lg"></i> पूरा 112-पेज लेमिनेशन डोर कैटलॉग (PDF) देखें / डाउनलोड करें
-            </a>
-        </div>
-    `;
-}
 
-if (categoryKey === 'hardware') {
-    container.innerHTML += `
-        <div class="sm:col-span-2">
-            <a href="pipes-catalog.pdf" target="_blank" rel="noopener noreferrer"
-               class="w-full bg-blue-700 hover:bg-blue-800 text-white font-bold py-3 rounded-xl text-sm flex items-center justify-center gap-2 shadow transition">
-                <i class="fas fa-file-pdf text-lg"></i> पूरा पाइप & फिटिंग्स प्राइस लिस्ट (21-पेज PDF) देखें / डाउनलोड करें
-            </a>
-        </div>
-    `;
-}
-if (categoryKey === 'lamination-door') {
-    container.innerHTML += `
-        <div class="sm:col-span-2">
-            <a href="lamination-catalog.pdf" target="_blank" rel="noopener noreferrer"
-               class="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-3 rounded-xl text-sm flex items-center justify-center gap-2 shadow transition">
-                <i class="fas fa-file-pdf text-lg"></i> पूरा 112-पेज लेमिनेशन डोर कैटलॉग (PDF) देखें / डाउनलोड करें
-            </a>
-        </div>
-    `;
-}
+            if (categoryKey === 'lamination-door') {
+                container.innerHTML += `
+                    <div class="sm:col-span-2">
+                        <a href="lamination-catalog.pdf" target="_blank" rel="noopener noreferrer"
+                           class="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-3 rounded-xl text-sm flex items-center justify-center gap-2 shadow transition">
+                            <i class="fas fa-file-pdf text-lg"></i> पूरा 112-पेज लेमिनेशन डोर कैटलॉग (PDF) देखें / डाउनलोड करें
+                        </a>
+                    </div>
+                `;
+            }
+
+            if (categoryKey === 'hardware') {
+                container.innerHTML += `
+                    <div class="sm:col-span-2">
+                        <a href="pipes-catalog.pdf" target="_blank" rel="noopener noreferrer"
+                           class="w-full bg-blue-700 hover:bg-blue-800 text-white font-bold py-3 rounded-xl text-sm flex items-center justify-center gap-2 shadow transition">
+                            <i class="fas fa-file-pdf text-lg"></i> पूरा पाइप & फिटिंग्स प्राइस लिस्ट (21-पेज PDF) देखें / डाउनलोड करें
+                        </a>
+                    </div>
+                `;
+            }
 
             data.items.forEach(item => {
                 const waText = encodeURIComponent(`नमस्ते शंकर हार्डवेयर, मुझे कैटलॉग में देखा गया ये सैंपल पसंद आया: *${item.name}*. कृपया इसका रेट और पूरी जानकारी दें।`);
@@ -1014,6 +1006,10 @@ if (categoryKey === 'lamination-door') {
                     </div>
                 `;
             });
+
+            if (typeof applyTranslationToElement === 'function' && currentLang === 'en') {
+                applyTranslationToElement(document.getElementById('catalogModal'));
+            }
 
             document.getElementById('catalogModal').classList.remove('hidden');
             document.body.style.overflow = 'hidden';
