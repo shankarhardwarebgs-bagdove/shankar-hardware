@@ -841,7 +841,9 @@
 
             const fullText = `नमस्ते शंकर हार्डवेयर एल्युमिनियम एण्ड ग्लास हाउस,%0A*नव वर्ष धमाका 2027 पूछताछ*%0A----------------------%0A*नाम:* ${encodeURIComponent(name)}%0A*मोबाइल:* ${encodeURIComponent(phone)}%0A*सेवा/सामान:* ${encodeURIComponent(service)}%0A*संदेश:* ${encodeURIComponent(msg || 'कृपया रेट और पूरी जानकारी दें।')}`;
 
-            window.open(`https://wa.me/917549270574?text=${fullText}`, '_blank');
+           document.getElementById("waLink1").href = `https://wa.me/917549270574?text=${fullText}`;
+document.getElementById("waLink2").href = `https://wa.me/918207795954?text=${fullText}`;
+document.getElementById("waModal").classList.remove("hidden");
         });
 
         // Share Website Function
