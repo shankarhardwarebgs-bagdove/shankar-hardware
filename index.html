@@ -339,7 +339,57 @@
             <!-- Rendered by JavaScript -->
         </div>
     </section>
+<!-- 28 Door Designs Auto Slideshow Section -->
+<section id="door-slideshow" class="py-12 px-4 bg-white border-b border-slate-200">
+    <div class="max-w-5xl mx-auto">
+        <div class="text-center mb-6">
+            <span class="inline-block bg-crimsonRich/10 text-crimsonRich font-extrabold text-xs px-4 py-1 rounded-full mb-2">
+                नए डिज़ाइन (New Arrival)
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-black text-navyDeep">
+                लेमिनेशन दरवाजा <span class="text-royalBlue">28+ डिज़ाइन गैलरी</span>
+            </h2>
+            <p class="text-slate-600 text-xs sm:text-sm mt-1">SP-504 से SP-587 तक सभी डिज़ाइन अपने आप बदलेंगे</p>
+        </div>
 
+        <div class="relative rounded-3xl overflow-hidden shadow-2xl border-2 border-gold/50 bg-navyDeep">
+            <!-- Slideshow Image -->
+            <div class="relative aspect-[16/10] sm:aspect-[16/9] w-full flex items-center justify-center bg-slate-900">
+                <img id="slideImage" src="slide1.jpg" alt="Door Design"
+                     class="w-full h-full object-contain transition-opacity duration-500">
+                
+                <!-- Design Number Badge -->
+                <div id="slideBadge"
+                     class="absolute top-3 left-3 bg-navyDeep/85 text-goldLight border border-gold/50 text-xs sm:text-sm font-extrabold px-3 py-1 rounded-full">
+                    SP-504 to SP-506 (1 / 28)
+                </div>
+
+                <!-- Previous Button -->
+                <button onclick="changeSlide(-1)"
+                        class="absolute left-2 sm:left-4 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/80 text-white w-9 h-9 sm:w-11 sm:h-11 rounded-full flex items-center justify-center transition">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+
+                <!-- Next Button -->
+                <button onclick="changeSlide(1)"
+                        class="absolute right-2 sm:right-4 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/80 text-white w-9 h-9 sm:w-11 sm:h-11 rounded-full flex items-center justify-center transition">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="bg-navyDeep text-white px-4 py-3 flex flex-wrap justify-between items-center gap-2 text-xs sm:text-sm">
+                <span class="text-goldLight font-semibold">
+                    <i class="fas fa-images mr-1"></i> कोई भी डिज़ाइन पसंद आए तो WhatsApp पर नंबर बताएं
+                </span>
+                <a href="lamination-catalog.pdf" target="_blank" rel="noopener noreferrer"
+                   class="bg-red-600 hover:bg-red-700 text-white font-bold px-3 py-1.5 rounded-lg text-xs transition flex items-center gap-1">
+                    <i class="fas fa-file-pdf"></i> पूरा 112-पेज PDF देखें
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
     <!-- 5. Promotional Advertisement Banner Highlights -->
     <section id="offers" class="py-16 bg-navyDeep text-white px-4">
         <div class="max-w-7xl mx-auto">
@@ -911,6 +961,37 @@ document.getElementById("waModal").classList.remove("hidden");
             document.getElementById('modalTitle').textContent = data.title;
             const container = document.getElementById('catalogItems');
             container.innerHTML = '';
+if (categoryKey === 'lamination-door') {
+    container.innerHTML += `
+        <div class="sm:col-span-2">
+            <a href="lamination-catalog.pdf" target="_blank" rel="noopener noreferrer"
+               class="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-3 rounded-xl text-sm flex items-center justify-center gap-2 shadow transition">
+                <i class="fas fa-file-pdf text-lg"></i> पूरा 112-पेज लेमिनेशन डोर कैटलॉग (PDF) देखें / डाउनलोड करें
+            </a>
+        </div>
+    `;
+}
+
+if (categoryKey === 'hardware') {
+    container.innerHTML += `
+        <div class="sm:col-span-2">
+            <a href="pipes-catalog.pdf" target="_blank" rel="noopener noreferrer"
+               class="w-full bg-blue-700 hover:bg-blue-800 text-white font-bold py-3 rounded-xl text-sm flex items-center justify-center gap-2 shadow transition">
+                <i class="fas fa-file-pdf text-lg"></i> पूरा पाइप & फिटिंग्स प्राइस लिस्ट (21-पेज PDF) देखें / डाउनलोड करें
+            </a>
+        </div>
+    `;
+}
+if (categoryKey === 'lamination-door') {
+    container.innerHTML += `
+        <div class="sm:col-span-2">
+            <a href="lamination-catalog.pdf" target="_blank" rel="noopener noreferrer"
+               class="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-3 rounded-xl text-sm flex items-center justify-center gap-2 shadow transition">
+                <i class="fas fa-file-pdf text-lg"></i> पूरा 112-पेज लेमिनेशन डोर कैटलॉग (PDF) देखें / डाउनलोड करें
+            </a>
+        </div>
+    `;
+}
 
             data.items.forEach(item => {
                 const waText = encodeURIComponent(`नमस्ते शंकर हार्डवेयर, मुझे कैटलॉग में देखा गया ये सैंपल पसंद आया: *${item.name}*. कृपया इसका रेट और पूरी जानकारी दें।`);
@@ -1198,6 +1279,40 @@ function toggleLanguage() {
     if (el) el.placeholder = text;
   }
 }
+</script>
+<script>
+// 28 Slideshow Images (slide1.jpg se slide28.jpg tak)
+const totalSlides = 28;
+let currentSlide = 1;
+
+function showSlide(n) {
+    if (n > totalSlides) currentSlide = 1;
+    else if (n < 1) currentSlide = totalSlides;
+    else currentSlide = n;
+
+    const img = document.getElementById('slideImage');
+    const badge = document.getElementById('slideBadge');
+    if (!img || !badge) return;
+
+    const startSp = 504 + (currentSlide - 1) * 3;
+    const endSp = startSp + 2;
+
+    img.style.opacity = '0.3';
+    setTimeout(() => {
+        img.src = `slide${currentSlide}.jpg`;
+        badge.textContent = `SP-${startSp} to SP-${endSp} (${currentSlide} / ${totalSlides})`;
+        img.style.opacity = '1';
+    }, 150);
+}
+
+function changeSlide(step) {
+    showSlide(currentSlide + step);
+}
+
+// Har 3.5 second mein apne aap agla design dikhayega
+setInterval(() => {
+    changeSlide(1);
+}, 3500);
 </script>
 </body>
 </html>
